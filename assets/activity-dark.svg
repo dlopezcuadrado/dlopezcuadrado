@@ -365,10 +365,11 @@
 <rect x="738" y="102" width="11" height="11" rx="2" fill="#151b23"><title>2026-11-26: 0</title></rect>
 <rect x="738" y="116" width="11" height="11" rx="2" fill="#151b23"><title>2026-11-27: 0</title></rect>
 <rect x="738" y="130" width="11" height="11" rx="2" fill="#151b23"><title>2026-11-28: 0</title></rect>
-<rect x="752" y="46" width="11" height="11" rx="2" fill="#033a16"><title>2026-11-29: 1</title></rect>
-<rect x="24.0" y="158" width="139.8" height="58" rx="6" fill="#151b23"/><text x="36.0" y="180" font-size="12" fill="#9198a1">Contributions</text><text x="36.0" y="203" font-size="18" font-weight="600" fill="#f0f6fc">1,778</text>
-<rect x="173.8" y="158" width="139.8" height="58" rx="6" fill="#151b23"/><text x="185.8" y="180" font-size="12" fill="#9198a1">Active days</text><text x="185.8" y="203" font-size="18" font-weight="600" fill="#f0f6fc">73</text>
+<rect x="752" y="46" width="11" height="11" rx="2" fill="#033a16"><title>2026-11-29: 2</title></rect>
+<rect x="752" y="60" width="11" height="11" rx="2" fill="#033a16"><title>2026-11-30: 1</title></rect>
+<rect x="24.0" y="158" width="139.8" height="58" rx="6" fill="#151b23"/><text x="36.0" y="180" font-size="12" fill="#9198a1">Contributions</text><text x="36.0" y="203" font-size="18" font-weight="600" fill="#f0f6fc">1,780</text>
+<rect x="173.8" y="158" width="139.8" height="58" rx="6" fill="#151b23"/><text x="185.8" y="180" font-size="12" fill="#9198a1">Active days</text><text x="185.8" y="203" font-size="18" font-weight="600" fill="#f0f6fc">74</text>
 <rect x="323.6" y="158" width="139.8" height="58" rx="6" fill="#151b23"/><text x="335.6" y="180" font-size="12" fill="#9198a1">Busiest day</text><text x="335.6" y="203" font-size="18" font-weight="600" fill="#f0f6fc">129</text>
-<rect x="473.4" y="158" width="139.8" height="58" rx="6" fill="#151b23"/><text x="485.4" y="180" font-size="12" fill="#9198a1">Current streak</text><text x="485.4" y="203" font-size="18" font-weight="600" fill="#f0f6fc">1 day</text>
+<rect x="473.4" y="158" width="139.8" height="58" rx="6" fill="#151b23"/><text x="485.4" y="180" font-size="12" fill="#9198a1">Current streak</text><text x="485.4" y="203" font-size="18" font-weight="600" fill="#f0f6fc">2 days</text>
 <rect x="623.2" y="158" width="139.8" height="58" rx="6" fill="#151b23"/><text x="635.2" y="180" font-size="12" fill="#9198a1">Longest streak</text><text x="635.2" y="203" font-size="18" font-weight="600" fill="#f0f6fc">11 days</text>
 </svg>
